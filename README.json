@@ -173,7 +173,7 @@
                 "open_issues": 15,
                 "owner": "OnsenUI",
                 "repo": "OnsenUI",
-                "stars": 8851,
+                "stars": 8850,
                 "topics": [
                   "android",
                   "angular",
@@ -483,7 +483,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T01:40:05.215Z",
+    "last_updated": "2026-11-29T00:02:15.788Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Onsen UI resources.",
